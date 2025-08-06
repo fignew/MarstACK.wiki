@@ -2,9 +2,10 @@ Welcome to the MarstACK wiki!
 
 How to configure your network to point the Marstek batteries to your install of MarstACK.
 
-* OpenWRT
-* PFSense
-* OPNSense
-* Fritz!Box
-* Ubiquiti
-* Mikrotik
+* [OpenWRT](OpenWRT)
+* [Pi-hole](Pi-hole)
+* [PFsense](PFsense)
+* [OPNsense](OPNsense)
+* [Fritz!Box](FritzBox)
+* [Ubiquiti](Ubiquiti)
+* [Mikrotik](Mikrotik)
