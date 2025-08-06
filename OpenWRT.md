@@ -12,7 +12,7 @@ It is also strongly recommended to give your battery a static IP address
 **/etc/config/dhcp**
 ```
     config host
-        option ip '192.168.1.XXX'
+        option ip '192.168.1.YYY'
         list mac '00:9C:17:BA:77:33'
         option name 'b2500'
         option dns '1'
