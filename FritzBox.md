@@ -1,4 +1,4 @@
-### Unfortunately as far as I know the Fritz!Box does not support the ability to override DNS entries
+Unfortunately as far as I know the Fritz!Box does not support the ability to override DNS entries
 
 You will have to run something like [PiHole](https://pi-hole.net/), [Adguard Home](https://adguard.com/en/adguard-home/overview.html), or [Technitium](https://technitium.com/dns/) as a local DNS server.
 
